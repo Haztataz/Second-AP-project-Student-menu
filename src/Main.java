@@ -287,7 +287,7 @@ public class Main {
     }
 
     public void menu() {
-        System.out.println("""
+        System.out.print("""
                 ------------------
                 1.Add
                 2.Show
@@ -300,7 +300,7 @@ public class Main {
     }
 
     public void addMenu() {
-        System.out.println("""
+        System.out.print("""
                 ------------------
                 1.Add a student
                 2.Add a student's Ap grade
@@ -311,7 +311,7 @@ public class Main {
     }
 
     public void showMenu() {
-        System.out.println("""
+        System.out.print("""
                 ------------------
                 1.Show all students
                 2.Show all student's Ap grades
@@ -324,7 +324,7 @@ public class Main {
     }
 
     public void editMenu() {
-        System.out.println("""
+        System.out.print("""
                 ------------------
                 1.Edit a student's name
                 2.Edit a student's ID
@@ -336,7 +336,7 @@ public class Main {
     }
 
     public void sortMenu() {
-        System.out.println("""
+        System.out.print("""
                 ------------------
                 1.Sort by alphabet
                 2.Sort by student ID
@@ -348,7 +348,7 @@ public class Main {
     }
 
     public void ascendAndDescendSortMenu() {
-        System.out.println("""
+        System.out.print("""
                 ------------------
                 1.Ascending sort
                 2.Descending sort
@@ -358,7 +358,7 @@ public class Main {
     }
 
     public void removeMenu() {
-        System.out.println("""
+        System.out.print("""
                 ------------------
                 1.Remove a student
                 2.Remove a student's AP grade
